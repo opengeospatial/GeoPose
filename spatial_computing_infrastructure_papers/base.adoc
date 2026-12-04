@@ -13,11 +13,11 @@ A top level ontology defines basic elements of models of segments of space and t
 
 *Target length:* Approximately 20 pages of main text, suitable for archive and journal publication +
 
-*Author(s):* Smyth + <co-authors>
+*Author(s):* Smyth
 
 *Affiliation(s):* ++[++To be completed++]++ +
 
-*Version/date:* Draft 0.10 — 25th November 2026
+*Version/date:* Draft 0.13 — 2nd December 2026
 ____
 *Note:* Each subsection has some placeholder text. I am replacing these
 as the manuscript develops.
@@ -25,29 +25,51 @@ ____
 
 === Abstract
 
-_Spatial Computing_ is concerned with the computational sensing and representation of physical things, the representation of imaginary things, and reasoning about and interacting with these things, their spatial and temporal relationships, and their capacity for action.
+_Spatial Computing_ is a discipline focused on the representation and sensing of physical things, the representation of imaginary things, reasoning about these things including their spatial and temporal relationships, and their capacity for action and interaction.
 
-==== Spatiotemporal scope
+==== Unlimited spatiotemporal scope
 
-Human perception is bound to three-dimensional Euclidean space and a monotonic time parameter. A human-facing visualization of unrestricted pseudo-Riemannian spacetime must implement a 3+1 coordinate foliation and a Euclidean embedding or chart projection to render causal and geometric relationships intelligible.
+Human perception is bound to three-dimensional Euclidean space and a monotonicly increasing time parameter. A human-facing visualization of unrestricted pseudo-Riemannian spacetime must implement a 3+1 coordinate foliation and a Euclidean embedding, i.e. a "snapshotting" of local Euclidean view, to render causal and geometric relationships intelligible.
 
-Acknowledging this requirement for projection or embedding to support human interaction requires care in implementation, but does not reduce the generality of representation and modelling.
+Acknowledging this requirement for projection or embedding to support human interaction requires care in implementation, but does not reduce the generality of representation and modelling. This Euclidean human visualisation requirement does not imply that relativistic effects are not important in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires relativistic corrections.
 
-==== Entities, fields, representations, collections
+Many implementations will be confined to a small region of Euclidean space, but the flexibility to incorporate any physical environment eliminates the restrictions imposed by Euclidean space and absolute time when needed.
 
-Spatial computing operates on discrete real things (_entities_) and spatially distributed material and physical phenomena (_fields_). Fields include distributions of matter, electromagnetic radiation, gravitational fields and temperature distributions. Entities and fields can be sensed, directly or indirectly.
+==== Things
 
-Spatial computing is also concerned with representations of, and interactions with, real and imaginary things. Representations of real things are _replicas_, and representations of imaginary things are _simulacra_. A simulacrum has no corresponding real entity, field, or collection thereof.
+Spatial computing operates on real and imaginary things. Some of these things are compact and some of the compact things can move and interact. Things fall in to four top level categopries: _entities_, _fields_, _representations_, and _collections_.
 
-Entities capable of independent action are _agents_. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
+===== Real things
+
+_Entities_ are one type of real thing. Entities are compact, have a unique identity, and may be mobile. Spatially distributed material and physical phenomena are (_fields_). Fields include distributions of matter, electromagnetic radiation, gravitational fields and temperature distributions. 
+
+Entities and fields are real in that they can be sensed, directly or indirectly.
+
+===== Imaginary things 
+
+Spatial computing also involves representations of, and interactions with, real and imaginary things. Representations of real things are _replicas_, and representations of imaginary things are _simulacra_. A simulacrum has no corresponding real entity, field, or collection. Some things that have a significant influence on entity interactions, such as political regions, timed no-parking zones, or holidays are simulacra.
+
+Replicas and simulacra may not themselves be represented.
+
+===== Smart things
+
+Entities capable of independent sensing and action are _agents_. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
+
+Replicas and simulacra may have agency.
 
 ===== Collections
 
 Entities, fields, replicas, and simulacra may be organised into (homogeneous) _collections_, where all members are elements of the same type. 
 
-Collections behave as en element of the type of the collection. For example, An entity collection may be treated as a complex entity. The same is true for field, replica, and simulacrum collections.
+Collections behave as en element of the type of the collection. For example, an entity collection may be treated as a complex entity. The same is true for field, replica, and simulacrum collections.
 
-Collections may be flat, with no hierarchical relationship between members, or collections may incorporate precedence rlationships between elements. These relationships might be in the form of a graph, a directed graph, a directed acyclic graph, or a tree hierarchy. For example, an _environment_ entity might be the root of a tree of elements within a bounded spacetime segment chosen for a specific application. 
+Collections may be flat, with no hierarchical relationship between members, or collections _may_ incorporate precedence relationships between elements. These relationships might be in the form of a graph, a directed graph, a directed acyclic graph, or a tree hierarchy. 
+
+One special example: an _environment_ is the root of a tree of all elements within a bounded spacetime segment chosen for a specific application. 
+
+Membership in a collection, or being a child of an element in a hierarchy, does not necessarily imply spatial containment. For example, a building may belong to an administrative collection without being spatially contained within the other members of that collection.
+
+A collection is an entity and may be part of another collection. The structure of collections is a design feature of an application.
 
 ==== Space and time
 
@@ -55,7 +77,9 @@ Entities, fields, replicas and simulacra are embedded in space and time, or in s
 
 In the most general physical model, spacetime is treated as a four-dimensional pseudo-Riemannian manifold with a Lorentzian metric. Depending on the requirements of a particular application, alternative or simplified mathematical models may be employed, including Minkowski spacetime, four-dimensional Euclidean space, or three-dimensional Euclidean space with absolute time.
 
-The conceptual model of spatial computing is not restricted to any particular choice of spacetime model, but the available catalogue of human-accessible spatiotemporal relationshipa does not extend beyond those of Euclidean three-space. The consequence is that while special and general relativistic effects may be faithfully modelled in internal representations and computations, interactions with humans are by necessity via projections to Euclidean three-space. This is a limitation of human mental perception and does not restrict models from fully accounting for relativistic effects. For eaxmple, distanct light sources whose observation is affected by gravitational lensing converting point light sources in a fully pseudo-Riemannian manifold to curved arcs in a Euclidean frame maintained in a human brain are perceived as arc rather than points by the human. Explicit general relativistic modelling of such phenomena as gravitational lensing is not precluded by the need to support human interaction and perception in a Euclidean
+The conceptual model of spatial computing is not restricted to any particular choice of spacetime model, but the available catalogue of human-accessible spatiotemporal relationshipa does not extend beyond those of Euclidean three-space. The consequence is that while special and general relativistic effects may be faithfully modelled in internal representations and computations, interactions with humans are by necessity via projections to Euclidean three-space. This is a limitation of human mental perception and does not restrict models from fully accounting for relativistic effects. For eaxmple, distinct light sources whose observation is affected by gravitational lensing converting point light sources in a fully pseudo-Riemannian manifold to curved arcs in a Euclidean frame maintained in a human brain are perceived as arc rather than points by the human. 
+
+Explicit general relativistic modelling of such phenomena as gravitational lensing is not precluded by the need to support human interaction and perception in a Euclidean
 
 In normal human experience, relative velocities are low and the region of interest is small enough that light travel time is also very small, effectively zero. In that case, all clocks will almost agree and a single universal time can be used as a practical approximation. If there are no large masses or energy concentrations creating significant curvature, then the familiar 3-dimensional Euclidean space may be combined with a single absolute time for a model of space and time that matches the human conception of everyday experience.
 
@@ -63,15 +87,22 @@ image::./images/top_level_concepts.png[Top level concepts, 600, 400]
 
 ==== Relationships
 
-Entities may have spatio-temporal _relationships_ with other entities, with fields, with replicas, and with simulacra. At application-independent level, these relationshps correspond to Clementini's Dimensionally Extended 9-Intersection Model (DE-9IM) combined with Allen's Relations for time. These relationships exist at all times and locations within the spatiotemporal bounds of an application.
+Entities may have spatio-temporal _relationships_ with other entities, with fields, with replicas, and with simulacra. Relationships are binary.
+
+At application-independent level, these relationshps correspond to Clementini's Dimensionally Extended 9-Intersection Model (DE-9IM) combined with Allen's Relations for time. These relationships exist at all times and locations within the spatiotemporal bounds of an application.
+Nevertheless, these relations must be augmented by measures of distance, direction and relative orientation in space. In time, Allen's relations must be augmented with a measure of durations and the temporal separation between intervals. Note that these relations are generally only meaningful in the Euclidean space and absolute time frame of a local human observer.
 
 ==== Configuration
 
-The set of all relationships is the _global configuration_. The set of all relationships relating to a specific entity is an _entity configuration_.
+The set of all relationships as observed at an instant in a local frame is a _global configuration_. The set of all relationships relating to a specific entity is an _entity configuration_. A global configuration is observer-dependent. In a constrained local frame, all observers may agree on a configuration to some degree of approximation.
 
-A _reconfiguration_ is a change in state of one or spatio-temporal relationships. For example, an agent may move from an "outside" relationshup with an entity to an inside relationship. 
+A _reconfiguration_ is a change in state of one or spatio-temporal relationships. For example, an agent may move from an "outside" relationship with an entity to an inside relationship. Reconfigurations always indicate qualitative change from the point of view of a selected observer.
 
-Applications may give a more detailled structure to the _interoperation_ between two elements.
+Applications almost certainly give a more detailled structure to the _interoperation_ between two elements.
+
+==== Configuration Events
+
+Any change in configuration is a configuration _event_. Entities may choose to be notified of events.
 
 === Keywords
 
@@ -101,7 +132,7 @@ entity; field; agent; replica; simulacrum; avatar.
 
 === 3. Use Cases
 
-Ose Hillyfields capture for examples.
+Use Hillyfields capture for examples.
 
 ==== 3.1. Directory of Spaces
 
