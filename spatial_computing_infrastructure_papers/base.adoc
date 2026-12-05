@@ -39,7 +39,7 @@ Spatial computing operates on real and imaginary things. Some of these things ar
 
 ===== Real things
 
-_Entities_ are one type of real thing. Entities are compact, have distinct identities and may be mobile. Spatially distributed material and physical phenomena are _fields_. Fields include distributions of matter, electromagnetic radiation, gravitational fields and temperature distributions.
+_Entities_ are one type of real thing. An entity is a discrete, individually identifiable physical thing that has spatial extent and may be mobile. Spatially distributed material and physical phenomena are _fields_. Fields include distributions of matter, electromagnetic radiation, gravitational fields and temperature distributions.
 
 Entities and fields are physically real and can be sensed, directly or indirectly.
 
@@ -49,31 +49,33 @@ Spatial computing also involves representations of, and interactions with, real 
 
 Some abstract things that have a significant influence on entity interactions, such as political regions, timed no-parking zones and holidays, may be represented by simulacra.
 
-Within this conceptual model, replicas and simulacra are not themselves represented by other replicas or simulacra.
+Within this conceptual model, replicas and simulacra are not themselves represented by other replicas or simulacra. There may be multiple replicas of a single physical entity.
 
 ===== Smart things
 
-Entities capable of independent sensing and action are _agents_. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
+Entities capable of independent sensing and action are _agents_, that is the possess _agency_, the capacity for independent sensing and action. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
 
 Replicas and simulacra may themselves possess agency.
 
 ===== Collections
 
-Entities, fields, replicas and simulacra may be organised into homogeneous _collections_, in which all members are elements of the same category.
+Entities, fields, replicas and simulacra may be organised into homogeneous _collections_, in which all members of the collection are elements of the same category: entities, fields, replicas, or simulacra. 
 
-A collection may be treated as a composite element of the category of its members. For example, an entity collection may be treated as a complex entity. The same applies to collections of fields, replicas and simulacra.
+A collection may be treated as a composite element of the type of its members. For example, an entity collection may be treated as a complex entity. The same applies to collections of fields, replicas and simulacra.
 
-Collections may be flat, with no explicitly defined structural relationships between members, or may incorporate structural relationships, including precedence relationships, between members. These relationships may be organised as undirected graphs, directed graphs, directed acyclic graphs or rooted trees.
-
-In one special case, an _environment_ is the root of a tree encompassing all elements within a bounded region of spacetime chosen for a specific application.
+Collections may be flat, with no explicitly defined structural relationships between members, or may incorporate structural relationships, including precedence relationships, between members. These relationships may be organised as undirected graphs, directed graphs, directed acyclic graphs or rooted trees. These are examples. There is no prescribed organisation of the members of a collection.
 
 Membership in a collection, or being a child of an element in a hierarchy, does not necessarily imply spatial containment. For example, a building may belong to an administrative collection without being spatially contained within any other member of that collection.
 
 A collection has its own identity and may be a member of another compatible collection. The structure of collections is a design feature of an application.
 
+==== Environment
+
+An _environment_ is the root of a tree encompassing all elements within a bounded region of spacetime chosen for a specific application. Every entity, field, replica, or simulacrum must appear exactly once in an envionment. An environment may reference collections as long as this requirement is met.
+
 ==== Space and time
 
-Entities, fields, replicas and simulacra are embedded in space and time, or in spacetime. Human perception is ordinarily organised in terms of local Euclidean space and an approximately universal time parameter. Modelling is not restricted to these approximations, but their implications for human interaction must be accounted for.
+Entities, fields, replicas and simulacra are embedded in space and time, or in spacetime. Human perception is ordinarily organised in terms of local Euclidean space and an approximately universal time parameter. Modelling is not restricted to these approximations, but their implications for human interaction must be accounted for. Though humans can reason about non-Euclidean geometry and relativistic relationships through symbolic, graphical and other representations, human spatial perception is approximately Euclidean.
 
 In the most general physical model considered here, spacetime is treated as a four-dimensional pseudo-Riemannian manifold with a Lorentzian metric. Depending on the requirements of a particular application, alternative or simplified mathematical models may be employed, including Minkowski spacetime, four-dimensional Euclidean space, or three-dimensional Euclidean space with absolute time.
 
@@ -99,7 +101,7 @@ At an application-independent level, spatial topological relationships may be de
 
 These relationships may be defined throughout the spatiotemporal bounds of an application.
 
-Spatial topological relationships may be augmented by quantitative measures of distance, direction and relative orientation. Temporal interval relationships may similarly be augmented by measures of duration and temporal separation.
+Spatial topological relationships may be augmented by predicates comparing quantitative measures of distance, direction and relative orientation to fixed values of those measures. Temporal interval relationships may similarly be augmented by predicates testing measures of duration and temporal separation against fixed limits.
 
 The interpretation of these relationships depends on the underlying spacetime model, the selected reference frame and, where applicable, the observer's definition of simultaneity. Their conventional forms are particularly applicable to local models based on Euclidean space and absolute time.
 
