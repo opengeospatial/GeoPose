@@ -1,9 +1,10 @@
 :stem: latexmath
-= Spatial Computing Infrastructure - Agents, Avatars, Spaces, Replicas, and their Interactions
-:title-separator: -
+
+= Spatial Computing Infrastructure:: A Conceptual Model
+:title-separator: ::
 
 == Summary: 
-A top level ontology defines basic elements of models of segments of space and time, people and other agents that may reside and act within these spaces, replicas of these spaces, avatars representing agents, and the interaction of each of these types of elements in spaces and replicas. 
+This is a top level conceptual model defining basic elements of models staged in bounded regions of space and time. The model is intended to be application independent, but does anticipate an implementation that is at least partly event-driven, with some decentralised network communication linking some model elements. The model contains people and other agents that may reside and act within these spaces, replicas of these spaces, avatars representing agents, and the interaction of each of these types of elements in spaces and replicas. 
 
 *Document type:* Reference documentation for practice and standardisation in support of spatial, temporal, and spatiotemporal observations and modelling. +
 
@@ -17,7 +18,7 @@ A top level ontology defines basic elements of models of segments of space and t
 
 *Affiliation(s):* ++[++To be completed++]++ +
 
-*Version/date:* Draft 0.13 — 2nd December 2026
+*Version/date:* Draft 0.18 — 4th December 2026
 ____
 *Note:* Each subsection has some placeholder text. I am replacing these
 as the manuscript develops.
@@ -25,13 +26,27 @@ ____
 
 === Abstract
 
-_Spatial computing_ is a discipline concerned with the sensing and representation of physical things, the representation of imaginary things, reasoning about these things and their spatial and temporal relationships, and their capacity for action and interaction.
+_Spatial computing_ is a discipline concerned with the sensing and representation of physical things, the representation of imaginary things, reasoning about these things and their spatial and temporal relationships, and their capacity for action and interaction. 
+
+This paper presents a conceptual model supporting spatial computing on bounded regions of space and time. Goals:
+
+- standardise terminology for describing space, time, and things residing in space and time;
+
+- remove barriers to rigorous treatment of space and time in spatial computations. 
+
+=== Outline
 
 ==== Unlimited spatiotemporal scope
 
-Human perception of the physical world is ordinarily organised in terms of three-dimensional Euclidean space and a monotonically increasing time parameter. Human-facing visualisation of general pseudo-Riemannian spacetime may require a local 3+1 decomposition, a sequence of spatial snapshots, or other mappings into Euclidean space to render causal and geometric relationships intelligible.
+Human perception of the physical world is ordinarily organised in terms of three-dimensional Euclidean space and a monotonically increasing time parameter. This reflects the restrictions of the human experience of space and time versus a global model of spacetime that works for all scales and conditions in the universe. 
 
-Acknowledging this requirement for projection or embedding to support human interaction requires care in implementation but does not reduce the generality of representation and modelling. The requirement for Euclidean human visualisation does not imply that relativistic effects are unimportant in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires relativistic corrections.
+This tension between human spatio-temporal perception and a universal four-dimensional spactime can be resolved by mappings between the two.
+
+Human-facing visualisation of general pseudo-Riemannian spacetime may require a local 3+1 decomposition, a sequence of spatial snapshots, or other mappings into Euclidean space to render causal and geometric relationships intelligible.
+
+Acknowledging this requirement for projection or embedding to support human interaction requires care in implementation but does not reduce the generality of representation and modelling. 
+
+The requirement for Euclidean human visualisation does not imply that relativistic effects are unimportant in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires fully relativistic calculations.
 
 ==== Things
 
@@ -39,7 +54,7 @@ Spatial computing operates on real and imaginary things. Some of these things ar
 
 ===== Real things
 
-_Entities_ are one type of real thing. An entity is a discrete, individually identifiable physical thing that has spatial extent and may be mobile. Spatially distributed material and physical phenomena are _fields_. Fields include distributions of matter, electromagnetic radiation, gravitational fields and temperature distributions.
+_Entities_ are one type of real thing. An entity is a discrete, individually identifiable physical thing that has spatial extent and may be mobile. Spatially distributed material and physical phenomena are _fields_. Fields include distributions of properties of space and time such as electric and magnetic fields, gravitational fields, and temperature distributions.
 
 Entities and fields are physically real and can be sensed, directly or indirectly.
 
@@ -53,7 +68,7 @@ Within this conceptual model, replicas and simulacra are not themselves represen
 
 ===== Smart things
 
-Entities capable of independent sensing and action are _agents_, that is the possess _agency_, the capacity for independent sensing and action. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
+Entities capable of independent sensing and action are _agents_, that is they possess _agency_, the capacity for independent sensing, including knowledge of configuration and configuration changes, and action, including mobility and interaction with other elements of an environment. Representations of real or imaginary agents are _avatars_. An avatar may be either a replica or a simulacrum.
 
 Replicas and simulacra may themselves possess agency.
 
@@ -105,19 +120,41 @@ Spatial topological relationships may be augmented by predicates comparing quant
 
 The interpretation of these relationships depends on the underlying spacetime model, the selected reference frame and, where applicable, the observer's definition of simultaneity. Their conventional forms are particularly applicable to local models based on Euclidean space and absolute time.
 
+==== Reference frames
+
+A _reference frame_ is a geometrical and, where applicable, temporal structure relative to which the spatial, temporal and spatiotemporal properties of things, and the relationships between things, are determined.
+
+A reference frame is defined with respect to an underlying model of space or spacetime and has a domain of validity within that model.
+
+Depending on the underlying model, a reference frame may incorporate a spatial origin, a set of spatial basis vectors, a time parameter, a definition of simultaneity, and a family of observers or observer trajectories. A reference frame need not admit a global coordinate system or a global decomposition of spacetime into space and time.
+
+In three-dimensional Euclidean space with absolute time, many spatial and temporal relationships are invariant under transformations between reference frames. In more general spacetime models, relationships may depend on the selected reference frame and its associated definition of simultaneity. Some relationships, including causal relationships between events, may nevertheless be invariant.
+
+Reference frames are first-class concepts within the conceptual model of spatial computing. An environment may have multiple reference frames, each with its own identity and domain of validity.
+
+The environmental monitor is the sole authority for the evaluation of relationships with respect to the reference frames of an environment. Where a relationship is frame-dependent, its evaluation is bound to a specific reference frame.
+
 ==== Configuration
 
-The set of all qualitative relationships evaluated at an instant within a selected local reference frame constitutes a _global configuration_. The subset of these relationships involving a specific entity constitutes an _entity configuration_.
+The set of all qualitative relationships evaluated at an instant within a selected reference frame constitutes a _global configuration_, linked to that reference frame. The subset of these relationships involving a specific entity constitutes an _entity configuration_. Note that except within a local Euclidean frame, there is no agreement between configurations linked to different reference frames since the underlying relationships may be frame-specific. Even within a uniformly Euclidean region, some relationships, such as angular orientation, may be frame-dependent.
 
 A global configuration is defined relative to a selected frame and its associated definition of simultaneity. In a sufficiently constrained local environment, configurations determined by different observers may agree to within an application-dependent degree of approximation.
 
-A _reconfiguration_ is a change in one or more qualitative spatiotemporal relationships. For example, an agent may move from being outside an entity to being inside it. Reconfigurations indicate qualitative changes with respect to the selected frame and the applicable relationship definitions.
+A _reconfiguration_ is a change in one or more qualitative spatiotemporal relationships in a configuration. For example, an agent may move from being outside an entity to being inside it. Reconfigurations indicate qualitative changes with respect to the selected frame and the applicable relationship definitions.
 
 Applications may define more detailed structures governing the _interoperation_ between elements.
 
 ==== Configuration events
 
 A change in configuration constitutes a configuration _event_. Agents may subscribe to notifications of selected configuration events.
+
+==== Environment monitoring
+
+An _environment monitor_ is a functional element that maintains awareness of an environment and its configurations. The environment monitor detects reconfigurations, identifies configuration events and generates event notifications for agents that have subscribed to those events.
+
+The environment monitor evaluates configurations and reconfigurations relative to the applicable reference frame and relationship definitions.
+
+The environment monitor is a logical functional element. Its implementation may be centralised or distributed. It does not exercise control over the elements of the environment.
 
 === Keywords
 
@@ -139,7 +176,7 @@ entity; field; agent; replica; simulacrum; avatar.
 
 ==== 2.1 cccc
 
-*TBD* Summarize existing definitions and representations. 
+NOTE: *TBD* Summarize existing definitions and representations. 
 
 ==== 2.2 dddd
 
@@ -147,87 +184,91 @@ entity; field; agent; replica; simulacrum; avatar.
 
 === 3. Use Cases
 
-Use Hillyfields capture for examples.
+NOTE: Use Hillyfields capture for examples.
 
 ==== 3.1. Directory of Spaces
 
-*TBD* Show the example from Hillyfields.
+NOTE: *TBD* Show the example from Hillyfields.
 
 ==== 3.1. Rendezvous
 
-*TBD* Show an example, possibly the solarpose example or something
+NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.
 
 ==== 3.1. Pointing Near Earth Orbit
 
-*TBD* Show an example, possibly the solarpose example or something
+NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.
 
-=== 4. Ontology
+=== 4. Detailled conceptual model
 
+==== 4.9 UML
 
+NOTE: TBD UML diagram and commentary goes here.
 
-==== 8.4 Comparison of examples across scales
+=== 5. Evaluation of the Conceptual Model
 
-=== 9. Evaluation of the Conceptual Model
+NOTE: TBD How does the CM support the use cases.
 
-==== 9.1 Evaluation criteria
+==== 5.1 Evaluation criteria
 
-==== 9.2 Competency questions
+NOTE: TBD Meet use cases? Rigorous representation? Dynamic functionality. Implementable? Allow application-specific customisation?
 
-==== 9.5 Limitations and open questions
+==== 5.2 Competency questions
 
-=== 10. Implications for Standardization
+==== 5.3 Limitations and open questions
 
-==== 10.1 Relationship to OGC GeoPose 1.0
+=== 6. Implications for Standardization
 
-*TBD* Identify proposed conceptual clarifications, additions, and
+==== 6.1 Relationship to OGC GeoPose 1.0
+
+NOTE: *TBD* Identify proposed conceptual clarifications, additions, and
 potential compatibility issues. Separate evidence-backed compatibility
 from aspirational compatibility.
 
-_Content goes here._
+NOTE: _Content goes here._
 
-==== 10.2 Conceptual model versus normative encodings
+==== 6.2 Conceptual model versus normative encodings
 
-*TBD* Explain why the model should remain implementation independent and
+NOTE: *TBD* Explain why the model should remain implementation independent and
 how distinct serializations might conform to the same semantics.
 
-_Content goes here._
+NOTE: _Content goes here._
 
-==== 10.3 External transformation standards and implementations
+==== 6.3 External transformation standards and implementations
 
-*TBD* Specify the division of responsibility between linked frame
+NOTE: *TBD* Specify the division of responsibility between linked frame
 concepts and separate reference-frame transformation specifications,
 software, ephemerides, and test suites.
 
-_Content goes here._
+NOTE: _Content goes here._
 
-==== 10.4 Conformance and interoperability considerations
+==== 6.4 Conformance and interoperability considerations
 
-*TBD* Propose future conceptual conformance questions without
+NOTE: *TBD* Propose future conceptual conformance questions without
 prematurely defining a normative conformance class or implementation
 test procedure.
 
-_Content goes here._
+NOTE: _Content goes here._
 
-==== 10.5 Future standardization roadmap
+==== 6.5 Future standardization roadmap
 
-*TBD* Describe possible subsequent OGC/ISO work and reference
+NOTE: *TBD* Describe possible subsequent OGC/ISO work and reference
 implementations, without presenting the research paper as an approved
 standard.
 
-_Content goes here._
+NOTE: _Content goes here._
 
-=== 11. Conclusions and Future Work
+=== 7. Conclusions and Future Work
 
-==== 11.1 Summary of findings
+==== 7.1 Summary of findings
 
-*TBD* Return to the central research question and summarize what the
+NOTE: *TBD* Return to the central research question and summarize what the
 paper has actually established through formalization and evaluation.
 
 _Content goes here._
 
-==== 11.2 Future research
+==== 7.2 Future research
 
 === Acknowledgments
 
