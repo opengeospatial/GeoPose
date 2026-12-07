@@ -138,7 +138,7 @@ The environmental monitor is the sole authority for the evaluation of relationsh
 
 The set of all qualitative relationships evaluated at an instant within a selected reference frame constitutes a _global configuration_, linked to that reference frame. The subset of these relationships involving a specific entity constitutes an _entity configuration_. Note that except within a local Euclidean frame, there is no agreement between configurations linked to different reference frames since the underlying relationships may be frame-specific. Even within a uniformly Euclidean region, some relationships, such as angular orientation, may be frame-dependent.
 
-A global configuration is defined relative to a selected frame and its associated definition of simultaneity. In a sufficiently constrained local environment, configurations determined by different observers may agree to within an application-dependent degree of approximation.
+A global configuration is defined relative to a selected frame and its associated definition of simultaneity. In a sufficiently constrained local environment, configurations determined by different observers may agree to within an application-dependent required degree of approximation.
 
 A _reconfiguration_ is a change in one or more qualitative spatiotemporal relationships in a configuration. For example, an agent may move from being outside an entity to being inside it. Reconfigurations indicate qualitative changes with respect to the selected frame and the applicable relationship definitions.
 
@@ -146,15 +146,19 @@ Applications may define more detailed structures governing the _interoperation_ 
 
 ==== Configuration events
 
-A change in configuration constitutes a configuration _event_. Agents may subscribe to notifications of selected configuration events.
+A change in configuration constitutes a reconfiguration _event_. Agents may subscribe to notifications of selected configuration events. The detection of reconfiguration and the mechanism for subscription to event messages is mediated by the environment monitor via application-specific means.
 
-==== Environment monitoring
+==== Environment monitor
 
 An _environment monitor_ is a functional element that maintains awareness of an environment and its configurations. The environment monitor detects reconfigurations, identifies configuration events and generates event notifications for agents that have subscribed to those events.
 
 The environment monitor evaluates configurations and reconfigurations relative to the applicable reference frame and relationship definitions.
 
 The environment monitor is a logical functional element. Its implementation may be centralised or distributed. It does not exercise control over the elements of the environment.
+
+==== The role of geometry
+
+The geometry of replicas and simulacra is an essential property of their definition. There are many structures and approaches to geometric modelling. The logical structure of spatial computing does not depend on the specific modelling approach, even though there may be significant advantages to using a specific approach driven by the application requirements, or the nature of sensed inputs. This conceptual model considers geometry to be a property outside its scope.
 
 === Keywords
 
@@ -174,37 +178,49 @@ entity; field; agent; replica; simulacrum; avatar.
 
 === 2. Prior Work
 
-==== 2.1 cccc
+==== 2.1 Existing models
 
 NOTE: *TBD* Summarize existing definitions and representations. 
 
-==== 2.2 dddd
+==== 2.2 Missing elements
 
-==== 2.3 eeee
+==== 2.3 Restrictive detail
 
 === 3. Use Cases
 
-NOTE: Use Hillyfields capture for examples.
+NOTE: Make a large list of examples, then focus on Hillyfields capture for examples.
 
-==== 3.1. Directory of Spaces
+==== 3.1 Use case examples
+
+==== 3.2 The Hillyfields data capture
+
+==== 3.3 Hillyfields use cases
+
+==== 3.3.1. Directory of Spaces
 
 NOTE: *TBD* Show the example from Hillyfields.
 
-==== 3.1. Rendezvous
+==== 3.3.2. Rendezvous
 
 NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.
 
-==== 3.1. Pointing Near Earth Orbit
+==== 3.3.3. Pointing at overhead satellites
 
 NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.
 
 === 4. Detailled conceptual model
 
-==== 4.9 UML
+==== 4.1. Narrative description
+
+NOTE: TBD Full description of model with diagrams goes here.
+
+==== 4.2. UML representation
 
 NOTE: TBD UML diagram and commentary goes here.
+
+==== 4.3. Summary
 
 === 5. Evaluation of the Conceptual Model
 
@@ -218,9 +234,20 @@ NOTE: TBD Meet use cases? Rigorous representation? Dynamic functionality. Implem
 
 ==== 5.3 Limitations and open questions
 
-=== 6. Implications for Standardization
+=== 6. Implications for standardization
 
-==== 6.1 Relationship to OGC GeoPose 1.0
+==== 6.1 Relationship to existing standards
+
+NOTE: When more complete, search for similar things in the literature.
+
+===== 6.1.1. OGC GeoPose 1.0
+
+===== 6.1.2. OGC CityGML 3.0
+
+===== 6.1.3. cccc
+
+===== 6.1.4. dddd
+
 
 NOTE: *TBD* Identify proposed conceptual clarifications, additions, and
 potential compatibility issues. Separate evidence-backed compatibility
@@ -228,7 +255,7 @@ from aspirational compatibility.
 
 NOTE: _Content goes here._
 
-==== 6.2 Conceptual model versus normative encodings
+==== 6.2 Conceptual model versus normative encodings or implementations
 
 NOTE: *TBD* Explain why the model should remain implementation independent and
 how distinct serializations might conform to the same semantics.
