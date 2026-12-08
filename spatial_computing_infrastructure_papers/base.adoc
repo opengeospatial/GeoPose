@@ -4,7 +4,7 @@
 :title-separator: ::
 
 == Summary: 
-This is a top level conceptual model defining basic elements of models staged in bounded regions of space and time. The model is intended to be application independent, but does anticipate an implementation that is at least partly event-driven, with some decentralised network communication linking some model elements. The model contains people and other agents that may reside and act within these spaces, replicas of these spaces, avatars representing agents, and the interaction of each of these types of elements in spaces and replicas. 
+This is a top level conceptual model defining basic elements of models staged in bounded regions of space and time. The model is intended to be application independent, but does anticipate an implementation that is at least partly event-driven, with some form of decentralised network communication linking some model elements. The model contains people and other agents that may reside and act within these spaces, replicas of these spaces, avatars representing agents, and the interaction of each of these types of elements in spaces and replicas. 
 
 *Document type:* Reference documentation for practice and standardisation in support of spatial, temporal, and spatiotemporal observations and modelling. +
 
