@@ -38,15 +38,15 @@ This paper presents a conceptual model supporting spatial computing on bounded r
 
 ==== Unlimited spatiotemporal scope
 
-Human perception of the physical world is ordinarily organised in terms of three-dimensional Euclidean space and a monotonically increasing time parameter. This reflects the restrictions of the human experience of space and time versus a global model of spacetime that works for all scales and conditions in the universe. 
+Human perception of the physical world is ordinarily organised in terms of three-dimensional Euclidean space and a monotonically increasing time parameter. This reflects the restrictions of the human experience of space and time. It works for small regions and modest precision but is not a global model of spacetime that works for all scales and conditions in the universe. Each model is staged in a bounded region, but there is no limit on where that region lies or how large it is.
 
-This tension between human spatio-temporal perception and a universal four-dimensional spactime can be resolved by mappings between the two.
+This tension between human spatiotemporal perception and a universal four-dimensional spacetime can be resolved by mappings between the two.
 
-Human-facing visualisation of general pseudo-Riemannian spacetime may require a local 3+1 decomposition, a sequence of spatial snapshots, or other mappings into Euclidean space to render causal and geometric relationships intelligible.
+Human-facing visualisation of a general pseudo-Riemannian spacetime requires a local 3+1 decomposition, a sequence of spatial snapshots, or other mappings into Euclidean space to render causal and geometric relationships intelligible.
 
-Acknowledging this requirement for projection or embedding to support human interaction requires care in implementation but does not reduce the generality of representation and modelling. 
+Mapping into Euclidean space to support human visualisation and interaction requires care in implementation but does not reduce the generality of representation and modelling. 
 
-The requirement for Euclidean human visualisation does not imply that relativistic effects are unimportant in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires fully relativistic calculations.
+The requirement for Euclidean human visualisation does not imply that relativistic effects are unimportant in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires relativistic corrections.
 
 ==== Things
 
