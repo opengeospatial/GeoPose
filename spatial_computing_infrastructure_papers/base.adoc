@@ -42,9 +42,15 @@ Human perception of the physical world is ordinarily organised in terms of three
 
 This tension between human spatiotemporal perception and a universal four-dimensional spacetime can be resolved by mappings between the two.
 
+.Ordinary interactions may involve Minkowskian or curved spacetime
+image::./images/ground_view_gnss.png[Even ordinary interactions may involve curved spacetime, 300, 175]
+
 Human-facing visualisation of a general pseudo-Riemannian spacetime requires a local 3+1 decomposition, a sequence of spatial snapshots, or other mappings into Euclidean space to render causal and geometric relationships intelligible.
 
-Mapping into Euclidean space to support human visualisation and interaction requires care in implementation but does not reduce the generality of representation and modelling. 
+Mapping into Euclidean space to support human visualisation and interaction requires care in implementation but does not reduce the generality of representation and modelling.
+
+.Everyday human experience: three-dimensional Euclidean space combined with a single absolute time
+image::./images/euclidean_space_absolute_time.png[Euclidean space plus absolute time, 600, 410]
 
 The requirement for Euclidean human visualisation does not imply that relativistic effects are unimportant in human activities. For example, satellite navigation operates within the domain of everyday human experience but nevertheless requires relativistic corrections.
 
@@ -54,9 +60,14 @@ Spatial computing operates on real and imaginary things. Some of these things ar
 
 ===== Real things
 
-_Entities_ are one type of real thing. An entity is a discrete, individually identifiable physical thing that has spatial extent and may be mobile. Spatially distributed material and physical phenomena are _fields_. Fields include distributions of properties of space and time such as electric and magnetic fields, gravitational fields, and temperature distributions.
+_Entities_ are one type of real thing. An entity is a discrete, individually identifiable physical thing that has spatial extent and may be mobile. Discrete means separate from other things. Identifiable means that the entity has a continuous timespan of existence and can be distinguished from other things during that lifetime.
+
+Spatially distributed material and physical phenomena are _fields_. Fields include distributions of properties of space and time such as electric and magnetic fields, gravitational fields, and temperature distributions. Fields and entities may occupy the same space at the same time.
 
 Entities and fields are physically real and can be sensed, directly or indirectly.
+
+.Core concepts are as generic as possible
+image::./images/top_level_concepts.png[Top-level concepts, 600, 400]
 
 ===== Representations
 
@@ -84,6 +95,9 @@ Membership in a collection, or being a child of an element in a hierarchy, does 
 
 A collection has its own identity and may be a member of another compatible collection. The structure of collections is a design feature of an application.
 
+.UML "things" class diagram
+image::./images/things_uml.png[UML class diagram of things, 600, 415]
+
 ==== Environment
 
 An _environment_ is the root of a tree encompassing all elements within a bounded region of spacetime chosen for a specific application. Every entity, field, replica, or simulacrum must appear exactly once in an envionment. An environment may reference collections as long as this requirement is met.
@@ -106,13 +120,17 @@ In normal human experience, relative velocities are low compared with the speed 
 
 If spatial curvature is negligible within the region of interest and the relevant temporal approximations are valid, familiar three-dimensional Euclidean space may be combined with a single absolute time to provide a model of space and time that corresponds to everyday human experience.
 
-image::./images/top_level_concepts.png[Top-level concepts, 600, 400]
-
 ==== Relationships
 
 Entities, fields, replicas and simulacra may have spatiotemporal _relationships_ with one another. Within this conceptual model, relationships are binary.
 
 At an application-independent level, spatial topological relationships may be described using the Dimensionally Extended Nine-Intersection Model (DE-9IM), and temporal interval relationships may be described using Allen's interval algebra, where the underlying models of space and time permit their application.
+
+.Spatial topological relationships: the Dimensionally Extended Nine-Intersection Model (DE-9IM)
+image::./images/de9im.png[DE-9IM intersection matrix and named predicates, 600, 380]
+
+.Temporal interval relationships: the 13 basic relations of Allen's interval algebra
+image::./images/allen_interval_algebra.png[Allen's interval algebra, 600, 415]
 
 These relationships may be defined throughout the spatiotemporal bounds of an application.
 
@@ -206,6 +224,9 @@ NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.
 
 ==== 3.3.3. Pointing at overhead satellites
+
+.Ground-level view: a GNSS receiver among houses, cars and people, receiving signals from GPS satellites overhead
+
 
 NOTE: *TBD* Show an example, possibly the solarpose example or something
 from Hillyfields.

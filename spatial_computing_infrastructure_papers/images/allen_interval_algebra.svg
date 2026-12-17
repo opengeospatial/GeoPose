@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="10" refX="13" refY="5" orient="auto"><path d="M0,0 L14,5 L0,10 Z" fill="#222"/></marker></defs>
+<rect width="1200" height="830" fill="#fff"/>
+<text x="30" y="38" font-size="22" text-anchor="start" fill="#222" font-weight="700">Allen&#x27;s interval algebra: the 13 basic relations between intervals X and Y</text>
+<text x="40" y="80" font-size="14" text-anchor="start" fill="#222" font-weight="700">Relation  X r Y</text>
+<text x="480" y="80" font-size="14" text-anchor="middle" fill="#222" font-weight="700">X (blue) and Y (orange) on a time line</text>
+<text x="740" y="80" font-size="14" text-anchor="start" fill="#222" font-weight="700">Endpoint conditions</text>
+<text x="990" y="80" font-size="14" text-anchor="start" fill="#222" font-weight="700">Inverse  Y r⁻¹ X</text>
+<line x1="30" y1="92" x2="1170" y2="92" stroke="#999"/>
+<rect x="30" y="102" width="1140" height="88" fill="#f7f9fc"/>
+<text x="40" y="152.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">before</text>
+<text x="150" y="152.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(b)</text>
+<rect x="280" y="126.0" width="120" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="480" y="150.0" width="160" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="272" y="139.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="472" y="163.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="152.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁺ &lt; y⁻</text>
+<text x="990" y="152.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">after</text>
+<text x="1110" y="152.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(bi)</text>
+<text x="40" y="240.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">meets</text>
+<text x="150" y="240.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(m)</text>
+<line x1="440" y1="208.0" x2="440" y2="260.0" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="280" y="214.0" width="160" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="440" y="238.0" width="160" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="272" y="227.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="432" y="251.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="240.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁺ = y⁻</text>
+<text x="990" y="240.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">met by</text>
+<text x="1110" y="240.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(mi)</text>
+<rect x="30" y="278" width="1140" height="88" fill="#f7f9fc"/>
+<text x="40" y="328.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">overlaps</text>
+<text x="150" y="328.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(o)</text>
+<rect x="280" y="302.0" width="200" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="400" y="326.0" width="200" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="272" y="315.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="392" y="339.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="328.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁻ &lt; y⁻ &lt; x⁺ &lt; y⁺</text>
+<text x="990" y="328.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">overlapped by</text>
+<text x="1110" y="328.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(oi)</text>
+<text x="40" y="416.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">starts</text>
+<text x="150" y="416.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(s)</text>
+<line x1="360" y1="384.0" x2="360" y2="436.0" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="360" y="390.0" width="120" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="360" y="414.0" width="240" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="352" y="403.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="352" y="427.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="416.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁻ = y⁻,  x⁺ &lt; y⁺</text>
+<text x="990" y="416.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">started by</text>
+<text x="1110" y="416.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(si)</text>
+<rect x="30" y="454" width="1140" height="88" fill="#f7f9fc"/>
+<text x="40" y="504.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">during</text>
+<text x="150" y="504.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(d)</text>
+<rect x="400" y="478.0" width="120" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="320" y="502.0" width="320" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="392" y="491.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="312" y="515.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="504.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">y⁻ &lt; x⁻,  x⁺ &lt; y⁺</text>
+<text x="990" y="504.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">contains</text>
+<text x="1110" y="504.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(di)</text>
+<text x="40" y="592.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">finishes</text>
+<text x="150" y="592.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(f)</text>
+<line x1="600" y1="560.0" x2="600" y2="612.0" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="480" y="566.0" width="120" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="360" y="590.0" width="240" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="472" y="579.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="352" y="603.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="592.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁺ = y⁺,  y⁻ &lt; x⁻</text>
+<text x="990" y="592.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">finished by</text>
+<text x="1110" y="592.0" font-size="14" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(fi)</text>
+<rect x="30" y="630" width="1140" height="88" fill="#f7f9fc"/>
+<text x="40" y="680.0" font-size="18" text-anchor="start" fill="#222" font-weight="700">equals</text>
+<text x="150" y="680.0" font-size="15" text-anchor="start" fill="#555" font-family="Consolas, Courier New, monospace">(eq)</text>
+<line x1="360" y1="648.0" x2="360" y2="700.0" stroke="#888" stroke-dasharray="4 3"/>
+<line x1="600" y1="648.0" x2="600" y2="700.0" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="360" y="654.0" width="240" height="16" rx="3" fill="#4a90d9" stroke="#1f5fa8" stroke-width="1.5"/>
+<rect x="360" y="678.0" width="240" height="16" rx="3" fill="#f0a040" stroke="#b8661a" stroke-width="1.5"/>
+<text x="352" y="667.0" font-size="13" text-anchor="end" fill="#1f5fa8" font-weight="700">X</text>
+<text x="352" y="691.0" font-size="13" text-anchor="end" fill="#b8661a" font-weight="700">Y</text>
+<text x="740" y="680.0" font-size="15" text-anchor="start" fill="#222" font-family="Consolas, Courier New, monospace">x⁻ = y⁻,  x⁺ = y⁺</text>
+<text x="990" y="680.0" font-size="16" text-anchor="start" fill="#222" font-weight="600">equals (symmetric)</text>
+<line x1="270" y1="736" x2="700" y2="736" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+<text x="710" y="741" font-size="18" text-anchor="start" fill="#222" font-weight="700" font-style="italic">t</text>
+<text x="40" y="776" font-size="13" text-anchor="start" fill="#444">x⁻, x⁺ and y⁻, y⁺ are the start and end points of X and Y. The relations are mutually exclusive and jointly exhaustive:</text>
+<text x="40" y="796" font-size="13" text-anchor="start" fill="#444">exactly one holds between any two intervals. Dashed lines mark coincident endpoints.</text>
+</svg>

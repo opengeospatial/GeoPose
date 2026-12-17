@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="760" fill="#fff"/>
+<text x="30" y="38" font-size="22" text-anchor="start" fill="#222" font-weight="700">Dimensionally Extended Nine-Intersection Model (DE-9IM)</text>
+<rect x="30" y="60" width="420" height="330" fill="#f4f4f4" stroke="#ccc"/>
+<text x="42" y="82" font-size="13" text-anchor="start" fill="#666" font-style="italic">Exterior E(A) ∩ E(B)</text>
+<rect x="70" y="110" width="220" height="180" rx="6" fill="#4a90d9" fill-opacity="0.35" stroke="#1f5fa8" stroke-width="4"/>
+<rect x="190" y="190" width="220" height="170" rx="6" fill="#f0a040" fill-opacity="0.35" stroke="#b8661a" stroke-width="4"/>
+<text x="110" y="150" font-size="26" text-anchor="start" fill="#1f5fa8" font-weight="700">A</text>
+<text x="370" y="345" font-size="26" text-anchor="start" fill="#b8661a" font-weight="700">B</text>
+<text x="100" y="175" font-size="13" text-anchor="start" fill="#1f5fa8">interior I(A)</text>
+<text x="300" y="330" font-size="13" text-anchor="end" fill="#b8661a">interior I(B)</text>
+<text x="240" y="245" font-size="13" text-anchor="middle" fill="#222" font-weight="600">I(A)∩I(B)</text>
+<text x="70" y="308" font-size="13" text-anchor="start" fill="#1f5fa8">boundary ∂A</text>
+<text x="410" y="182" font-size="13" text-anchor="end" fill="#b8661a">boundary ∂B</text>
+<circle cx="290" cy="190" r="6" fill="#222"/>
+<circle cx="190" cy="290" r="6" fill="#222"/>
+<text x="298" y="210" font-size="12" text-anchor="start" fill="#222">∂A∩∂B: 2 points</text>
+<text x="725.0" y="90" font-size="15" text-anchor="middle" fill="#222" font-weight="600">Intersection matrix for A overlaps B</text>
+<text x="615.0" y="110" font-size="16" text-anchor="middle" fill="#b8661a" font-weight="700">I(B)</text>
+<text x="725.0" y="110" font-size="16" text-anchor="middle" fill="#b8661a" font-weight="700">∂B</text>
+<text x="835.0" y="110" font-size="16" text-anchor="middle" fill="#b8661a" font-weight="700">E(B)</text>
+<text x="546" y="161.0" font-size="16" text-anchor="end" fill="#1f5fa8" font-weight="700">I(A)</text>
+<rect x="560" y="120" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="615.0" y="164.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">2</text>
+<rect x="670" y="120" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="725.0" y="164.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">1</text>
+<rect x="780" y="120" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="835.0" y="164.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">2</text>
+<text x="546" y="231.0" font-size="16" text-anchor="end" fill="#1f5fa8" font-weight="700">∂A</text>
+<rect x="560" y="190" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="615.0" y="234.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">1</text>
+<rect x="670" y="190" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="725.0" y="234.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">0</text>
+<rect x="780" y="190" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="835.0" y="234.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">1</text>
+<text x="546" y="301.0" font-size="16" text-anchor="end" fill="#1f5fa8" font-weight="700">E(A)</text>
+<rect x="560" y="260" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="615.0" y="304.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">2</text>
+<rect x="670" y="260" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="725.0" y="304.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">1</text>
+<rect x="780" y="260" width="110" height="70" fill="#fdf6e3" stroke="#222" stroke-width="1.4"/>
+<text x="835.0" y="304.0" font-size="26" text-anchor="middle" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">2</text>
+<text x="725.0" y="360" font-size="16" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">DE-9IM string:  212101212</text>
+<text x="935" y="110" font-size="13" text-anchor="start" fill="#222" font-weight="600">Cell value = dimension of intersection</text>
+<text x="943" y="142" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">F</text>
+<text x="971" y="142" font-size="14" text-anchor="start" fill="#222">empty</text>
+<text x="943" y="168" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">0</text>
+<text x="971" y="168" font-size="14" text-anchor="start" fill="#222">point(s)</text>
+<text x="943" y="194" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">1</text>
+<text x="971" y="194" font-size="14" text-anchor="start" fill="#222">curve(s)</text>
+<text x="943" y="220" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">2</text>
+<text x="971" y="220" font-size="14" text-anchor="start" fill="#222">area(s)</text>
+<text x="943" y="246" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">T</text>
+<text x="971" y="246" font-size="14" text-anchor="start" fill="#222">non-empty (0, 1 or 2)</text>
+<text x="943" y="272" font-size="17" text-anchor="start" fill="#222" font-weight="700" font-family="Consolas, Courier New, monospace">*</text>
+<text x="971" y="272" font-size="14" text-anchor="start" fill="#222">any value</text>
+<text x="935" y="310" font-size="13" text-anchor="start" fill="#444" font-style="italic">Matrix entry (r, c) = dim( r ∩ c )</text>
+<line x1="30" y1="425" x2="1170" y2="425" stroke="#ccc"/>
+<text x="30" y="455" font-size="16" text-anchor="start" fill="#222" font-weight="600">Named spatial predicates and their DE-9IM patterns (region / region)</text>
+<rect x="35.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="101.0" cy="545" r="34" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="101.0" cy="545" r="34" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<circle cx="101.0" cy="545" r="34" fill="none" stroke="#1f5fa8" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="101.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Equals</text>
+<text x="101.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A equals B</text>
+<text x="101.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*F**FFF*</text>
+<rect x="177.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="213.0" cy="545" r="22" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="273.0" cy="545" r="22" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<text x="243.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Disjoint</text>
+<text x="243.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A disjoint B</text>
+<text x="243.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">FF*FF****</text>
+<rect x="319.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="361.0" cy="545" r="24" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="409.0" cy="545" r="24" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<text x="385.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Touches</text>
+<text x="385.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A touches B</text>
+<text x="385.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">FT*******</text>
+<text x="385.0" y="697" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">or F**T*****,</text>
+<text x="385.0" y="712" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">F***T****</text>
+<rect x="461.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="511.0" cy="545" r="28" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="543.0" cy="545" r="28" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<text x="527.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Overlaps</text>
+<text x="527.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A overlaps B</text>
+<text x="527.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*T***T**</text>
+<rect x="603.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="669.0" cy="545" r="40" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="669.0" cy="545" r="18" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<text x="669.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Contains</text>
+<text x="669.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A contains B</text>
+<text x="669.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*****FF*</text>
+<rect x="745.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="811.0" cy="545" r="40" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<circle cx="811.0" cy="545" r="18" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<text x="811.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Within</text>
+<text x="811.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A within B</text>
+<text x="811.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*F**F***</text>
+<rect x="887.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="953.0" cy="545" r="40" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="971.0" cy="545" r="22" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<text x="953.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">Covers</text>
+<text x="953.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A covers B</text>
+<text x="953.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*****FF*</text>
+<text x="953.0" y="697" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">or *T****FF*,</text>
+<text x="953.0" y="712" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">***T**FF*, ****T*FF*</text>
+<rect x="1029.0" y="475" width="132" height="250" rx="6" fill="#fafafa" stroke="#ddd"/>
+<circle cx="1095.0" cy="545" r="40" fill="#f0a040" fill-opacity="0.4" stroke="#b8661a" stroke-width="2.5"/>
+<circle cx="1113.0" cy="545" r="22" fill="#4a90d9" fill-opacity="0.4" stroke="#1f5fa8" stroke-width="2.5"/>
+<text x="1095.0" y="620" font-size="15" text-anchor="middle" fill="#222" font-weight="700">CoveredBy</text>
+<text x="1095.0" y="645" font-size="12" text-anchor="middle" fill="#555" font-style="italic">A coveredBy B</text>
+<text x="1095.0" y="675" font-size="15" text-anchor="middle" fill="#222" font-family="Consolas, Courier New, monospace">T*F**F***</text>
+<text x="1095.0" y="697" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">or *TF**F***,</text>
+<text x="1095.0" y="712" font-size="10.5" text-anchor="middle" fill="#666" font-family="Consolas, Courier New, monospace">**FT*F***, **F*TF***</text>
+<text x="1170" y="750" font-size="12" text-anchor="end" fill="#555" font-style="italic">A shown in blue, B in orange. Intersects = not Disjoint.</text>
+</svg>
